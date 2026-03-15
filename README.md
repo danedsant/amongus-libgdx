@@ -1,33 +1,16 @@
-# AmongUs
+# Project Among Us
 
-A [libGDX](https://libgdx.com/) project generated with [gdx-liftoff](https://github.com/libgdx/gdx-liftoff).
+An Among Us like game developed in Java using libGDX and Kryonet as a project for Computer Science III course
 
-This project was generated with a template including simple application launchers and an `ApplicationAdapter` extension that draws libGDX logo.
+Una Implementacion del juego amongus como proyecto para la asignatura Tecnicas de Programacion III
 
-## Platforms
+## Overview / Resumen del Juego
 
-- `core`: Main module with the application logic shared by all platforms.
-- `lwjgl3`: Primary desktop platform using LWJGL3; was called 'desktop' in older docs.
+In this game, players can play as Impostors o Crewmates, Crewmates need to cooperate to complete their given tasks
+to win the game and also stay alert for suspicious behaviors on other members in the crew to detect and eject the impostor,on the other hand, the impostors objective is to tactically aproach members and execute them without being discovered to win
 
-## Gradle
+En este juego, los jugadores pueden jugar como Tripulantes o Impostores siguiendo la dinamica del juego original,
+los tripulantes deben colaborar para cumplir las tareas asignadas y tambien estar alertas de comportamientos sospechosos por parte de otros miembros del equipo para detectar y expulsar al impostor y ganar, por otro lado, el Impostor debe emplear un acercamiento tactico a los miembros del equipos para eliminarlos uno a uno sin ser descubierto para ganar
 
-This project uses [Gradle](https://gradle.org/) to manage dependencies.
-The Gradle wrapper was included, so you can run Gradle tasks using `gradlew.bat` or `./gradlew` commands.
-Useful Gradle tasks and flags:
 
-- `--continue`: when using this flag, errors will not stop the tasks from running.
-- `--daemon`: thanks to this flag, Gradle daemon will be used to run chosen tasks.
-- `--offline`: when using this flag, cached dependency archives will be used.
-- `--refresh-dependencies`: this flag forces validation of all dependencies. Useful for snapshot versions.
-- `build`: builds sources and archives of every project.
-- `cleanEclipse`: removes Eclipse project data.
-- `cleanIdea`: removes IntelliJ project data.
-- `clean`: removes `build` folders, which store compiled classes and built archives.
-- `eclipse`: generates Eclipse project data.
-- `idea`: generates IntelliJ project data.
-- `lwjgl3:jar`: builds application's runnable jar, which can be found at `lwjgl3/build/libs`.
-- `lwjgl3:run`: starts the application.
-- `test`: runs unit tests (if any).
 
-Note that most tasks that are not specific to a single project can be run with `name:` prefix, where the `name` should be replaced with the ID of a specific project.
-For example, `core:clean` removes `build` folder only from the `core` project.
