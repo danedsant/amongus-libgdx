@@ -1,6 +1,6 @@
 # Project Among Us
 
-A Among Us like partial implementation game developed in Java using libGDX and Kryonet as a project for Computer Science III course
+A partial implementation of the Among Us game, developed in Java using LibGDX and Kryonet as a project for Computer Science III course
 
 Una Implementacion parcial del juego amongus como proyecto para la asignatura Tecnicas de Programacion III
 
