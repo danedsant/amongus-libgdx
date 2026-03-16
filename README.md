@@ -4,7 +4,7 @@ An Among Us like game developed in Java using libGDX and Kryonet as a project fo
 
 Una Implementacion del juego amongus como proyecto para la asignatura Tecnicas de Programacion III
 
-<img src="assets/personajes/Azul.png" alt="Chamongus" width="300" height="200">
+<img src="assets/personajes/Azul.png" alt="Chamongus" width="200" height="200">
 
 ## Overview / Resumen del Juego
 
