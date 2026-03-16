@@ -8,7 +8,7 @@ Una Implementacion del juego amongus como proyecto para la asignatura Tecnicas d
 
 ## Overview / Resumen del Juego
 
-In this game, players can play as Impostors o Crewmates, Crewmates need to cooperate to complete their given tasks
+In this game, players can play as Impostors or Crewmates, Crewmates need to cooperate to complete their given tasks
 to win the game and also stay alert for suspicious behaviors on other members in the crew to detect and eject the impostor,on the other hand, the impostors objective is to tactically aproach members and execute them without being discovered to win
 
 En este juego, los jugadores pueden jugar como Tripulantes o Impostores siguiendo la dinamica del juego original,
