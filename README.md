@@ -4,7 +4,7 @@ A partial implementation of the Among Us game, developed in Java using LibGDX an
 
 Una Implementacion parcial del juego amongus hecha en Java usando LibGDX y Kryonet como proyecto para la asignatura Tecnicas de Programacion III
 
-<img src="assets/personajes/Azul.png" alt="Chamongus" width="200" height="200"><img src="assets/personajes/Rojo.png" alt="Chamongus" width="200" height="200"><img src="assets/personajes/Rosa.png" alt="Chamongus" width="200" height="200"><img src="assets/personajes/Blanco.png" alt="Chamongus" width="200" height="200">
+<img src="assets/personajes/Azul.png" alt="Chamongus" width="100" height="100"><img src="assets/personajes/Rojo.png" alt="Chamongus" width="100" height="100"><img src="assets/personajes/Rosa.png" alt="Chamongus" width="100" height="100"><img src="assets/personajes/Blanco.png" alt="Chamongus" width="100" height="100">
 
 
 ## Overview / Resumen del Juego
